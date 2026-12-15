@@ -7,7 +7,7 @@
 <meta content="width=device-width,initial-scale=1" name="viewport"/>
 <link href="https://TIDES-transit.github.io/TIDES/main/datapackage/" rel="canonical"/>
 <link href="../tables/" rel="prev"/>
-<link href="../getting-started/" rel="next"/>
+<link href="../migration-v1-to-v2/" rel="next"/>
 <link href="../assets/tides.ico" rel="icon"/>
 <meta content="mkdocs-ProperDocs 1.6.7, mkdocs-material-9.8.2" name="generator"/>
 <title>Data Package - Transit Integrated Data Exchange Specification (TIDES) Suite</title>
@@ -348,6 +348,18 @@
 </li>
 </ul>
 </nav>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="../migration-v1-to-v2/">
+<span class="md-ellipsis">
+    
+  
+    Migrating to v2.0
+  
+
+    
+  </span>
+</a>
 </li>
 </ul>
 </nav>
@@ -858,10 +870,10 @@
 <span class="w">            </span><span class="p">]</span>
 <span class="w">        </span><span class="p">},</span>
 <span class="w">        </span><span class="p">{</span>
-<span class="w">            </span><span class="nt">"name"</span><span class="p">:</span><span class="w"> </span><span class="s2">"operators"</span><span class="p">,</span>
+<span class="w">            </span><span class="nt">"name"</span><span class="p">:</span><span class="w"> </span><span class="s2">"crew"</span><span class="p">,</span>
 <span class="w">            </span><span class="nt">"profile"</span><span class="p">:</span><span class="w"> </span><span class="s2">"tabular-data-resource"</span><span class="p">,</span>
-<span class="w">            </span><span class="nt">"path"</span><span class="p">:</span><span class="w"> </span><span class="s2">"operators.csv"</span><span class="p">,</span>
-<span class="w">            </span><span class="nt">"schema"</span><span class="p">:</span><span class="w"> </span><span class="s2">"https://raw.githubusercontent.com/TIDES-transit/TIDES/main/spec/operators.schema.json"</span><span class="p">,</span>
+<span class="w">            </span><span class="nt">"path"</span><span class="p">:</span><span class="w"> </span><span class="s2">"crew.csv"</span><span class="p">,</span>
+<span class="w">            </span><span class="nt">"schema"</span><span class="p">:</span><span class="w"> </span><span class="s2">"https://raw.githubusercontent.com/TIDES-transit/TIDES/main/spec/crew.schema.json"</span><span class="p">,</span>
 <span class="w">            </span><span class="nt">"sources"</span><span class="p">:</span><span class="w"> </span><span class="p">[</span>
 <span class="w">                </span><span class="p">{</span>
 <span class="w">                    </span><span class="nt">"title"</span><span class="p">:</span><span class="w"> </span><span class="s2">"Where did data come from?"</span><span class="p">,</span>
@@ -928,6 +940,20 @@
 <span class="w">            </span><span class="p">]</span>
 <span class="w">        </span><span class="p">},</span>
 <span class="w">        </span><span class="p">{</span>
+<span class="w">            </span><span class="nt">"name"</span><span class="p">:</span><span class="w"> </span><span class="s2">"vehicle_crew"</span><span class="p">,</span>
+<span class="w">            </span><span class="nt">"profile"</span><span class="p">:</span><span class="w"> </span><span class="s2">"tabular-data-resource"</span><span class="p">,</span>
+<span class="w">            </span><span class="nt">"path"</span><span class="p">:</span><span class="w"> </span><span class="s2">"vehicle_crew.csv"</span><span class="p">,</span>
+<span class="w">            </span><span class="nt">"schema"</span><span class="p">:</span><span class="w"> </span><span class="s2">"https://raw.githubusercontent.com/TIDES-transit/TIDES/main/spec/vehicle_crew.schema.json"</span><span class="p">,</span>
+<span class="w">            </span><span class="nt">"sources"</span><span class="p">:</span><span class="w"> </span><span class="p">[</span>
+<span class="w">                </span><span class="p">{</span>
+<span class="w">                    </span><span class="nt">"title"</span><span class="p">:</span><span class="w"> </span><span class="s2">"Where did data come from?"</span><span class="p">,</span>
+<span class="w">                    </span><span class="nt">"component"</span><span class="p">:</span><span class="w"> </span><span class="s2">"Type of technology component, i.e. `CAD/AVL`"</span><span class="p">,</span>
+<span class="w">                    </span><span class="nt">"product"</span><span class="p">:</span><span class="w"> </span><span class="s2">"Product used."</span><span class="p">,</span>
+<span class="w">                    </span><span class="nt">"vendor"</span><span class="p">:</span><span class="w"> </span><span class="s2">"Vendor selling product."</span>
+<span class="w">                </span><span class="p">}</span>
+<span class="w">            </span><span class="p">]</span>
+<span class="w">        </span><span class="p">},</span>
+<span class="w">        </span><span class="p">{</span>
 <span class="w">            </span><span class="nt">"name"</span><span class="p">:</span><span class="w"> </span><span class="s2">"station_activities"</span><span class="p">,</span>
 <span class="w">            </span><span class="nt">"profile"</span><span class="p">:</span><span class="w"> </span><span class="s2">"tabular-data-resource"</span><span class="p">,</span>
 <span class="w">            </span><span class="nt">"path"</span><span class="p">:</span><span class="w"> </span><span class="s2">"station_activities.csv"</span><span class="p">,</span>
@@ -942,10 +968,10 @@
 <span class="w">            </span><span class="p">]</span>
 <span class="w">        </span><span class="p">},</span>
 <span class="w">        </span><span class="p">{</span>
-<span class="w">            </span><span class="nt">"name"</span><span class="p">:</span><span class="w"> </span><span class="s2">"passenger_events"</span><span class="p">,</span>
+<span class="w">            </span><span class="nt">"name"</span><span class="p">:</span><span class="w"> </span><span class="s2">"device_events"</span><span class="p">,</span>
 <span class="w">            </span><span class="nt">"profile"</span><span class="p">:</span><span class="w"> </span><span class="s2">"tabular-data-resource"</span><span class="p">,</span>
-<span class="w">            </span><span class="nt">"path"</span><span class="p">:</span><span class="w"> </span><span class="s2">"passenger_events.csv"</span><span class="p">,</span>
-<span class="w">            </span><span class="nt">"schema"</span><span class="p">:</span><span class="w"> </span><span class="s2">"https://raw.githubusercontent.com/TIDES-transit/TIDES/main/spec/passenger_events.schema.json"</span><span class="p">,</span>
+<span class="w">            </span><span class="nt">"path"</span><span class="p">:</span><span class="w"> </span><span class="s2">"device_events.csv"</span><span class="p">,</span>
+<span class="w">            </span><span class="nt">"schema"</span><span class="p">:</span><span class="w"> </span><span class="s2">"https://raw.githubusercontent.com/TIDES-transit/TIDES/main/spec/device_events.schema.json"</span><span class="p">,</span>
 <span class="w">            </span><span class="nt">"sources"</span><span class="p">:</span><span class="w"> </span><span class="p">[</span>
 <span class="w">                </span><span class="p">{</span>
 <span class="w">                    </span><span class="nt">"title"</span><span class="p">:</span><span class="w"> </span><span class="s2">"Where did data come from?"</span><span class="p">,</span>
@@ -1431,14 +1457,15 @@ jsonschema-cli<span class="w"> </span>validate<span class="w"> </span><span clas
 <span class="w">          </span><span class="p">},</span>
 <span class="w">          </span><span class="nt">"tides-table"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span>
 <span class="w">            </span><span class="nt">"enum"</span><span class="p">:</span><span class="w"> </span><span class="p">[</span>
+<span class="w">              </span><span class="s2">"device_events"</span><span class="p">,</span>
 <span class="w">              </span><span class="s2">"devices"</span><span class="p">,</span>
 <span class="w">              </span><span class="s2">"fare_transactions"</span><span class="p">,</span>
-<span class="w">              </span><span class="s2">"operators"</span><span class="p">,</span>
+<span class="w">              </span><span class="s2">"crew"</span><span class="p">,</span>
 <span class="w">              </span><span class="s2">"station_activities"</span><span class="p">,</span>
-<span class="w">              </span><span class="s2">"passenger_events"</span><span class="p">,</span>
 <span class="w">              </span><span class="s2">"stop_visits"</span><span class="p">,</span>
 <span class="w">              </span><span class="s2">"train_cars"</span><span class="p">,</span>
 <span class="w">              </span><span class="s2">"trips_performed"</span><span class="p">,</span>
+<span class="w">              </span><span class="s2">"vehicle_crew"</span><span class="p">,</span>
 <span class="w">              </span><span class="s2">"vehicle_locations"</span><span class="p">,</span>
 <span class="w">              </span><span class="s2">"vehicle_train_cars"</span><span class="p">,</span>
 <span class="w">              </span><span class="s2">"vehicles"</span>

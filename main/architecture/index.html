@@ -309,6 +309,18 @@
   </span>
 </a>
 </li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="../migration-v1-to-v2/">
+<span class="md-ellipsis">
+    
+  
+    Migrating to v2.0
+  
+
+    
+  </span>
+</a>
+</li>
 </ul>
 </nav>
 </li>
@@ -602,6 +614,7 @@
 <th style="text-align: left;">name</th>
 <th style="text-align: left;">title</th>
 <th style="text-align: left;">description</th>
+<th style="text-align: left;">profile</th>
 <th style="text-align: left;">required</th>
 </tr>
 </thead>
@@ -610,66 +623,84 @@
 <td style="text-align: left;"><a href="../tables/#vehicle-locations"><code>vehicle-locations</code></a></td>
 <td style="text-align: left;">Vehicle Locations</td>
 <td style="text-align: left;">Timestamped vehicle locations and speeds.</td>
+<td style="text-align: left;">tabular-data-resource</td>
 <td style="text-align: left;">False</td>
 </tr>
 <tr>
-<td style="text-align: left;"><a href="../tables/#passenger-events"><code>passenger-events</code></a></td>
-<td style="text-align: left;">Passenger Events</td>
-<td style="text-align: left;">Timestamped passenger-related events, including boardings and alightings.</td>
+<td style="text-align: left;"><a href="../tables/#device-events"><code>device-events</code></a></td>
+<td style="text-align: left;">Device Events</td>
+<td style="text-align: left;">Timestamped device-recorded events, including boardings, alightings, fare gate passages, and mobile validator events.</td>
+<td style="text-align: left;">tabular-data-resource</td>
 <td style="text-align: left;">False</td>
 </tr>
 <tr>
 <td style="text-align: left;"><a href="../tables/#fare-transactions"><code>fare-transactions</code></a></td>
 <td style="text-align: left;">Fare Transactions</td>
 <td style="text-align: left;">Timestamped fare transaction, associated with devices.</td>
+<td style="text-align: left;">tabular-data-resource</td>
 <td style="text-align: left;">False</td>
 </tr>
 <tr>
 <td style="text-align: left;"><a href="../tables/#stop-visits"><code>stop-visits</code></a></td>
 <td style="text-align: left;">Stop Visits</td>
 <td style="text-align: left;">Summarized boarding, alighting, arrival, departure, and other events (kneel engaged, ramp deployed, etc.) by trip and stop for each service date.</td>
+<td style="text-align: left;">tabular-data-resource</td>
 <td style="text-align: left;">False</td>
 </tr>
 <tr>
 <td style="text-align: left;"><a href="../tables/#trips-performed"><code>trips-performed</code></a></td>
 <td style="text-align: left;">Trips Performed</td>
 <td style="text-align: left;">Trips performed for each service date.</td>
+<td style="text-align: left;">tabular-data-resource</td>
 <td style="text-align: left;">False</td>
 </tr>
 <tr>
 <td style="text-align: left;"><a href="../tables/#station-activities"><code>station-activities</code></a></td>
 <td style="text-align: left;">Station Activities</td>
 <td style="text-align: left;">Summarized transactions, entries, and exits by stop or station and time period for each service date (for events not associated with a trip).</td>
+<td style="text-align: left;">tabular-data-resource</td>
 <td style="text-align: left;">False</td>
 </tr>
 <tr>
 <td style="text-align: left;"><a href="../tables/#devices"><code>devices</code></a></td>
 <td style="text-align: left;">Devices</td>
 <td style="text-align: left;">Measurement devices, such as AVL, APC, and AFC devices, associated with vehicles or stops or stations.</td>
+<td style="text-align: left;">tabular-data-resource</td>
 <td style="text-align: left;">False</td>
 </tr>
 <tr>
 <td style="text-align: left;"><a href="../tables/#train-cars"><code>train-cars</code></a></td>
 <td style="text-align: left;">Train Cars</td>
 <td style="text-align: left;">Assets that comprise vehicles, such as train cars, with descriptive information.</td>
+<td style="text-align: left;">tabular-data-resource</td>
 <td style="text-align: left;">False</td>
 </tr>
 <tr>
 <td style="text-align: left;"><a href="../tables/#vehicle-train-cars"><code>vehicle-train-cars</code></a></td>
 <td style="text-align: left;">Vehicle Train Cars</td>
 <td style="text-align: left;">Relationships between assets and vehicles.</td>
+<td style="text-align: left;">tabular-data-resource</td>
 <td style="text-align: left;">False</td>
 </tr>
 <tr>
 <td style="text-align: left;"><a href="../tables/#vehicles"><code>vehicles</code></a></td>
 <td style="text-align: left;">Vehicles</td>
 <td style="text-align: left;">Vehicles, including buses and train consists, with descriptive information.</td>
+<td style="text-align: left;">tabular-data-resource</td>
 <td style="text-align: left;">False</td>
 </tr>
 <tr>
-<td style="text-align: left;"><a href="../tables/#operators"><code>operators</code></a></td>
-<td style="text-align: left;">Operators</td>
-<td style="text-align: left;">Personnel who operate vehicles.</td>
+<td style="text-align: left;"><a href="../tables/#crew"><code>crew</code></a></td>
+<td style="text-align: left;">Crew</td>
+<td style="text-align: left;">Transit personnel who serve as vehicle or station crew, including operators, conductors, and fare inspectors.</td>
+<td style="text-align: left;">tabular-data-resource</td>
+<td style="text-align: left;">False</td>
+</tr>
+<tr>
+<td style="text-align: left;"><a href="../tables/#vehicle-crew"><code>vehicle-crew</code></a></td>
+<td style="text-align: left;">Vehicle Crew</td>
+<td style="text-align: left;">Crew member assignments to vehicles and trips, supporting multiple crew members and mid-trip reliefs.</td>
+<td style="text-align: left;">tabular-data-resource</td>
 <td style="text-align: left;">False</td>
 </tr>
 </tbody>
@@ -680,11 +711,11 @@
 <p>Files in the TIDES suite are related to each other and other open standards as follows:</p>
 <div class="mermaid">graph LR;
     avl(((AVL))) --&gt; vehicle_locations[/vehicle_locations/]
-    APC --&gt; passenger_events[/passenger_events/]
+    APC --&gt; device_events[/device_events/]
     AFC --&gt; fare_transactions[/fare_transactions/]
     vehicle_locations --&gt; summary[Summary Process]
     fare_transactions --&gt; summary
-    passenger_events --&gt; summary
+    device_events --&gt; summary
     summary --&gt; |stop_id,trip_id,vehicle_id|stop_visits[/stop_visits/]
     summary --&gt;|stop_id| station_activities[/station_activities/]
     summary --&gt; trips_performed[/trips_performed/]
@@ -696,7 +727,7 @@
     train_cars -.- |train_car_id| devices[/devices/]
     vehicles  --- |vehicle_id| devices
     vehicles --&gt; |vehicle_id|trips_performed
-    operators[/operators/] -.-&gt; |operator_id| trips_performed
+    crew[/crew/] -.-&gt; |operator_id| trips_performed
     stop_times.txt --&gt; |"
         stop_times.txt: stop_id,stop_sequence
         stop_visits: stop_id,scheduled_stop_sequence
@@ -709,15 +740,15 @@
     "| vehicle_locations
     stop_times.txt --&gt; |"
         stop_times.txt: stop_id,stop_sequence
-        passenger_events: stop_id,scheduled_stop_sequence
-    "| passenger_events
+        device_events: stop_id,scheduled_stop_sequence
+    "| device_events
     stop_times.txt --&gt; |"
         stop_times.txt: stop_id,stop_sequence
         fare_transactions: stop_id,scheduled_stop_sequence
     "| fare_transactions
     subgraph eventf [Event Data]
         vehicle_locations
-        passenger_events
+        device_events
         fare_transactions
     end
     subgraph summaryf [Summary Files]
@@ -738,7 +769,7 @@
     end
     subgraph additional [ Additional Data ]
         devices
-        operators
+        crew
     end
     click stops.txt "https://gtfs.org/schedule/reference/#stopstxt"
     click stop_times.txt "https://gtfs.org/schedule/reference/#stop_timestxt"
@@ -751,7 +782,7 @@
     click vehicles "../tables/#vehicles"
     click devices "../tables/#devices"
     click vehicle_locations "../tables/#vehicle-locations"
-    click passenger_events "../tables/#passenger-events"
+    click device_events "../tables/#device-events"
     click fare_transactions "../tables/#fare-transactions"
 </div>
 <div class="admonition tip">
