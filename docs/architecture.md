@@ -2,6 +2,9 @@
 
 Schemas for TIDES suite.
 
+**This page is based on v2.0-alpha.1, the first pre-release of TIDES v2.0.**
+*For comparison, see [this page in v1.0](https://tides-transit.org/v1.0/architecture/), the current stable release.*
+
 [`tides.spec.json`]:../spec/tides.spec.json
 
 ## Files in Specification
